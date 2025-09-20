@@ -1,1 +1,1 @@
-# Welcome to the python-projects wiki!
+# Python Projects wiki!
